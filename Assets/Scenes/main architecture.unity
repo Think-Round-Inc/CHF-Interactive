@@ -10527,7 +10527,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProgramTeleport
   playerRoot: {fileID: 1048631311}
-  destination: {fileID: 1031387249}
+  destination: {fileID: 149202496}
   navigationWindow: {fileID: 509044674}
 --- !u!23 &7733387799008029168
 MeshRenderer:
@@ -10677,7 +10677,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProgramTeleport
   playerRoot: {fileID: 1048631311}
-  destination: {fileID: 1031387249}
+  destination: {fileID: 492471887}
   navigationWindow: {fileID: 509044674}
 --- !u!1 &7802263683584738561
 GameObject:
@@ -10985,7 +10985,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProgramTeleport
   playerRoot: {fileID: 1048631311}
-  destination: {fileID: 1031387249}
+  destination: {fileID: 1544676867}
   navigationWindow: {fileID: 509044674}
 --- !u!33 &8093944305984123319
 MeshFilter:
@@ -11430,7 +11430,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProgramTeleport
   playerRoot: {fileID: 1048631311}
-  destination: {fileID: 1031387249}
+  destination: {fileID: 276363232}
   navigationWindow: {fileID: 509044674}
 --- !u!1 &8617059871493443382
 GameObject:
@@ -11752,7 +11752,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProgramTeleport
   playerRoot: {fileID: 1048631311}
-  destination: {fileID: 1031387249}
+  destination: {fileID: 374667380}
   navigationWindow: {fileID: 509044674}
 --- !u!23 &8996665974010489901
 MeshRenderer:
@@ -11838,7 +11838,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProgramTeleport
   playerRoot: {fileID: 1048631311}
-  destination: {fileID: 1031387249}
+  destination: {fileID: 1103440284}
   navigationWindow: {fileID: 509044674}
 --- !u!1 &9010997361235490419
 GameObject:
